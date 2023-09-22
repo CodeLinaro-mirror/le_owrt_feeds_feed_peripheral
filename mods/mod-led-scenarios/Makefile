@@ -6,7 +6,7 @@ SHORT_DESCRIPTION:=LED devices scenario management module
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_VERSION:=v0.1.4
-PKG_SOURCE_URL:=https://$(SAH_GIT_USER):$(SAH_GIT_TOKEN)@$(SAH_GIT)/$(SAH_GIT_GROUP)/components/mod-led-scenarios.git
+PKG_SOURCE_URL:=https://$(SAH_GIT_USER):$(SAH_GIT_TOKEN)@$(SAH_GIT)/$(SAH_GIT_GROUP)/mod-led-scenarios.git
 PKG_MIRROR_HASH:=skip
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
@@ -22,7 +22,7 @@ define Package/$(PKG_NAME)
   CATEGORY:=amx
   SUBMENU:=Modules
   TITLE:=$(SHORT_DESCRIPTION)
-  URL:=https://$(SAH_GIT)/$(SAH_GIT_GROUP)/components/mod-led-scenarios
+  URL:=https://$(SAH_GIT)/$(SAH_GIT_GROUP)/mod-led-scenarios
   DEPENDS += +libamxc
   DEPENDS += +libamxp
   DEPENDS += +libamxd
