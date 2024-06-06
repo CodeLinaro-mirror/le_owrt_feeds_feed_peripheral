@@ -2,11 +2,11 @@ include $(TOPDIR)/rules.mk
 -include $(STAGING_DIR)/components.config
 
 PKG_NAME:=mod-led-scenarios
-PKG_VERSION:=v0.6.3
+PKG_VERSION:=v0.7.0
 SHORT_DESCRIPTION:=LED devices scenario management module
 
 PKG_SOURCE_PROTO:=git
-PKG_SOURCE_VERSION:=v0.6.3
+PKG_SOURCE_VERSION:=v0.7.0
 PKG_SOURCE_URL:=https://$(SAH_GIT_USER):$(SAH_GIT_TOKEN)@$(SAH_GIT)/$(SAH_GIT_GROUP)/mod-led-scenarios.git
 PKG_MIRROR_HASH:=skip
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
