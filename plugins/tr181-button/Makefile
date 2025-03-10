@@ -1,13 +1,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=tr181-button
-PKG_VERSION:=v0.1.1
+PKG_VERSION:=v0.1.x
 SHORT_DESCRIPTION:=Implementation of the Button HL API to expose the buttons and its states in (tr181) data model
 
-PKG_SOURCE:=tr181-button-v0.1.1.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-button/-/archive/v0.1.1
-PKG_HASH:=a37f225cd472d39b7c25b5f04094af21ee6c74c8b01ea6269a1508e089dc916f
-PKG_BUILD_DIR:=$(BUILD_DIR)/tr181-button-v0.1.1
+PKG_SOURCE_PROTO:=git
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-button.git
+PKG_SOURCE_VERSION:=0d3265b74de5ad96b2a59309ff0db292a9e27a1a
+PKG_MIRROR_HASH:=skip
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
