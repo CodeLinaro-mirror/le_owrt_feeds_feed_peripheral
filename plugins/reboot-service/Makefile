@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=reboot-service
-PKG_VERSION:=sah-next_v1.0.2
+PKG_VERSION:=sah-next_v1.0.3
 SHORT_DESCRIPTION:=Plugin to count and log the reason of each reboot
 
-PKG_SOURCE:=reboot-service-sah-next_v1.0.2.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.0.2
-PKG_HASH:=b3bcfbeaa3f90f13cedfaddd73b05fbf5445c7e5d52d76892218aca47deb0d1b
-PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.0.2
+PKG_SOURCE:=reboot-service-sah-next_v1.0.3.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.0.3
+PKG_HASH:=a920350cf6b98f66355e59d90a0e9c19780cf3d3dad80533c4be54462ce13da8
+PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.0.3
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
