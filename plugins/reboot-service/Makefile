@@ -1,13 +1,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=reboot-service
-PKG_VERSION:=sah-next_v1.1.0
+PKG_VERSION:=sah-next_v1.2.0
 SHORT_DESCRIPTION:=Plugin to count and log the reason of each reboot
 
-PKG_SOURCE:=reboot-service-sah-next_v1.1.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.1.0
-PKG_HASH:=cb59a9e170cfddb19a1e8ea73a3a8c44fe7561eab78bcb41188464e2b15a2284
-PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.1.0
+PKG_SOURCE:=reboot-service-sah-next_v1.2.0.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.2.0
+PKG_HASH:=0685b4eace0e5fd1b6004f419d49c23de63bf8f3596e6a188510d3b57f6a408a
+PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.2.0
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
@@ -34,6 +34,7 @@ define Package/$(PKG_NAME)
   DEPENDS += +libamxd
   DEPENDS += +libamxj
   DEPENDS += +libamxo
+  DEPENDS += +libamxm
   DEPENDS += +libsahtrace
   DEPENDS += +amxrt
   DEPENDS += +mod-dmext
