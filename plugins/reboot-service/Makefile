@@ -1,13 +1,15 @@
+# WARNING: Automatically generated file using BAF (Build system Agnostic File) tooling
+# WARNING: You should contribute changes to https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/blob/main/baf.yml instead
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=reboot-service
-PKG_VERSION:=sah-next_v1.2.0
+PKG_VERSION:=sah-next_v1.2.2
 SHORT_DESCRIPTION:=Plugin to count and log the reason of each reboot
 
-PKG_SOURCE:=reboot-service-sah-next_v1.2.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.2.0
-PKG_HASH:=0685b4eace0e5fd1b6004f419d49c23de63bf8f3596e6a188510d3b57f6a408a
-PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.2.0
+PKG_SOURCE:=reboot-service-sah-next_v1.2.2.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service/-/archive/sah-next_v1.2.2
+PKG_HASH:=090e48a5d658f6b9d501f8005eb2aa120e0a20410b05c2d67b4ce061567361dd
+PKG_BUILD_DIR:=$(BUILD_DIR)/reboot-service-sah-next_v1.2.2
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
@@ -26,7 +28,7 @@ include $(INCLUDE_DIR)/package.mk
 
 define Package/$(PKG_NAME)
   CATEGORY:=prpl Foundation
-  SUBMENU:=Plugins
+  SUBMENU:=Ambiorix
   TITLE:=$(SHORT_DESCRIPTION)
   URL:=https://gitlab.com/prpl-foundation/components/core/plugins/reboot-service
   DEPENDS += +libamxc
