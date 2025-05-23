@@ -11,9 +11,13 @@ config SAH_AMX_TR181_LED
     bool "Build a tr181 compatible leds manager"
     default y
 
-config SAH_AMX_TR181_LED_ORDER
-    int "Start up order"
+config SAH_AMX_TR181_LED_START_ORDER
+    int "TR181 Led plugin start up order"
     default 15
+
+config SAH_AMX_TR181_LED_STOP_ORDER
+    int "TR181 Led plugin shutdown order"
+    default 85
 
 config SAH_AMX_TR181_LED_RUN_AS_USER
     string "User will be used for the tr181-led plugin"
