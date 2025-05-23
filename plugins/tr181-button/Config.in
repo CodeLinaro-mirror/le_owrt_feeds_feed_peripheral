@@ -11,9 +11,13 @@ config SAH_AMX_TR181_BUTTON
     bool "Build tr181-button itself"
     default y
 
-config SAH_AMX_TR181_BUTTON_ORDER
+config SAH_AMX_TR181_BUTTON_START_ORDER
     int "Start up order for the tr181 button plugin"
     default 42
+
+config SAH_AMX_TR181_BUTTON_STOP_ORDER
+    int "Shutdown order for the tr181 button plugin"
+    default 58
 
 endmenu
 
