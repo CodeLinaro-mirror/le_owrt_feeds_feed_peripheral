@@ -3,13 +3,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=tr181-led
-PKG_VERSION:=sah-next_v1.1.3
+PKG_VERSION:=sah-next_v1.1.4
 SHORT_DESCRIPTION:=TR-181 compatible plugin for device LEDs management
 
-PKG_SOURCE:=tr181-led-sah-next_v1.1.3.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-led/-/archive/sah-next_v1.1.3
-PKG_HASH:=39f7b27fb8447ecdbdf95e403e024c08cf5eff1dd27fe0159ea0f69860f9a315
-PKG_BUILD_DIR:=$(BUILD_DIR)/tr181-led-sah-next_v1.1.3
+PKG_SOURCE:=tr181-led-sah-next_v1.1.4.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-led/-/archive/sah-next_v1.1.4
+PKG_HASH:=ec618d05ad337146528e7b4df7f4d82c5cc5a69b54d22cf471f0fd83262bf7a5
+PKG_BUILD_DIR:=$(BUILD_DIR)/tr181-led-sah-next_v1.1.4
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
