@@ -3,13 +3,13 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=tr181-button
-PKG_VERSION:=sah-next_v0.4.0
-SHORT_DESCRIPTION:=Implementation of the Button HL API to expose the buttons and its states in (tr181) data model
+PKG_VERSION:=sah-next-4.1_v0.1.0
+SHORT_DESCRIPTION:=Implementation of Device
 
-PKG_SOURCE:=tr181-button-sah-next_v0.4.0.tar.gz
-PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-button/-/archive/sah-next_v0.4.0
-PKG_HASH:=2b8e9b43325886793e8e1805410755a0f0449a43380d196d4fc4fa388a62887a
-PKG_BUILD_DIR:=$(BUILD_DIR)/tr181-button-sah-next_v0.4.0
+PKG_SOURCE:=tr181-button-sah-next-4.1_v0.1.0.tar.gz
+PKG_SOURCE_URL:=https://gitlab.com/prpl-foundation/components/core/plugins/tr181-button/-/archive/sah-next-4.1_v0.1.0
+PKG_HASH:=bb2de1bc275ea1d93488f1fce9433bc1b93f913178b2cba7162d21c0f0c45591
+PKG_BUILD_DIR:=$(BUILD_DIR)/tr181-button-sah-next-4.1_v0.1.0
 PKG_MAINTAINER:=Soft At Home <support.opensource@softathome.com>
 PKG_LICENSE:=BSD-2-Clause-Patent
 PKG_LICENSE_FILES:=LICENSE
@@ -46,7 +46,7 @@ define Package/$(PKG_NAME)
 endef
 
 define Package/$(PKG_NAME)/description
-	Implementation of the Button HL API to expose the buttons and its states in (tr181) data model.
+	Implementation of Device.X_PRPLWARE-COM_Buttons object of the TR-181 datamodel
 endef
 
 define Build/Compile

@@ -8,7 +8,7 @@ menu "Select tr181-button build options"
     depends on PACKAGE_tr181-button
 
 config SAH_AMX_TR181_BUTTON
-    bool "Build tr181-button itself"
+    bool "TR-181 Device.X_PRPLWARE-COM_Buttons datamodel implementation"
     default y
 
 config SAH_AMX_TR181_BUTTON_START_ORDER
