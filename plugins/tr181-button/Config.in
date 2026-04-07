@@ -1,4 +1,4 @@
-# WARNING: Automatically generated file using BAF (Build system Agnostic File) tooling (version 2.40.3)
+# WARNING: Automatically generated file using BAF (Build system Agnostic File) tooling (version master)
 # WARNING: You should contribute changes to https://gitlab.com/prpl-foundation/components/core/plugins/tr181-button/-/blob/main/baf.yml instead
 config PACKAGE_tr181-button
     tristate
@@ -13,14 +13,6 @@ config SAH_AMX_TR181_BUTTON
     bool "TR-181 Device.X_PRPLWARE-COM_Buttons datamodel implementation"
     default y
 
-config SAH_AMX_TR181_BUTTON_START_ORDER
-    int "Start up order for the tr181 button plugin"
-    default 42
-
-config SAH_AMX_TR181_BUTTON_STOP_ORDER
-    int "TR-181 Device.X_PRPLWARE-COM_Buttons datamodel implementation"
-    default 58
-
 config SAH_AMX_TR181_BUTTON_RUN_AS_USER
     string "User will be used for the tr181-button plugin"
     default "tr181_app"
@@ -28,6 +20,14 @@ config SAH_AMX_TR181_BUTTON_RUN_AS_USER
 config SAH_AMX_TR181_BUTTON_RUN_AS_GROUP
     string "Group will be used for the tr181-button plugin"
     default "tr181_app"
+
+config SAH_AMX_TR181_BUTTON_START_ORDER
+    int "Start up order for the tr181 button plugin"
+    default 40
+
+config SAH_AMX_TR181_BUTTON_STOP_ORDER
+    int "Shutdown order for the tr181 button plugin"
+    default 60
 
 endmenu
 
